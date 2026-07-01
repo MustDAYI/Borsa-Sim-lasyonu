@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borsa Kahoot</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sound Synth & Audio Control -->
+    <div id="audio-control" class="hidden">
+        <button id="mute-btn" title="Sesi Kapat/Aç">🔊</button>
+    </div>
+
+    <!-- Main Container -->
+    <main id="app-container">
+        
+        <!-- 1. GİRİŞ EKRANI -->
+        <section id="login-screen" class="screen active">
+            <div class="card login-card">
+                <h1>📊 BORSA KAHOOT 📊</h1>
+                <p class="subtitle">Piyasa dalgalanmalarına karşı doğru hamleyi yap,<br>portföyünü büyüt ve lider ol!</p>
+                
+                <div class="form-group">
+                    <label for="username">Yatırımcı Adınızı Giriniz:</label>
+                    <input type="text" id="username" placeholder="Örn: Warren" autocomplete="off" maxlength="15">
+                </div>
+                
+                <button id="start-game-btn" class="btn primary-btn">🚀 Oyunu Başlat</button>
+                
+                <!-- Mobil Bağlantı Bilgisi -->
+                <div id="connection-info" class="hidden">
+                    <hr>
+                    <p class="connection-title">📱 Mobil Cihazdan Oynamak İçin:</p>
+                    <p class="connection-desc">Bilgisayarınızla aynı Wi-Fi ağına bağlanın ve telefonunuzdan bu adresi açın:</p>
+                    <code id="mobile-url">http://192.168.1.X:5000</code>
+                    <div id="qrcode-container">
+                        <img id="qrcode-img" src="" alt="Bağlantı QR Kodu">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SİNEMATİK GEÇİŞ EKRANI -->
+        <section id="transition-screen" class="screen">
+            <div class="transition-content">
+                <h2 id="transition-title">SORU 1</h2>
+                <h3 id="transition-subtitle">Hazır Mısınız?</h3>
+                <div id="countdown-number">3</div>
+            </div>
+        </section>
+
+        <!-- 3. SORU / OYUN EKRANI -->
+        <section id="question-screen" class="screen">
+            <!-- Üst Bilgi Barı -->
+            <div class="game-header">
+                <div class="card info-card portfolio-info">
+                    <span class="info-label">💰 Portföyüm</span>
+                    <span id="portfolio-val" class="info-value">10.000,00 TL</span>
+                </div>
+                <div class="card info-card timer-info">
+                    <span class="info-label">⏱️ Süre</span>
+                    <div class="timer-wrapper">
+                        <span id="timer-val" class="info-value">30</span>
+                        <div class="timer-progress-container">
+                            <div id="timer-progress-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Olay (Soru) Kartı -->
+            <div class="card question-card">
+                <div class="emoji-badge" id="question-emoji-badge">
+                    <span id="question-emoji">📢</span>
+                </div>
+                <h2 id="question-text">Soru Yükleniyor...</h2>
+            </div>
+
+            <!-- Şıklar -->
+            <div class="options-grid" id="options-container">
+                <!-- Javascript tarafından doldurulacak -->
+            </div>
+
+            <!-- Geri Bildirim ve Mantık Kartı -->
+            <div class="card feedback-card hidden" id="feedback-panel">
+                <div class="feedback-result" id="feedback-result-text">Netice: +10% 📈</div>
+                <div class="feedback-logic" id="feedback-logic-text">Mantık: Savunma sanayi öne çıkar...</div>
+                <button id="next-action-btn" class="btn action-btn">Ara Tabloyu Göster</button>
+            </div>
+        </section>
+
+        <!-- 4. ARA LİDERLİK TABLOSU EKRANI -->
+        <section id="leaderboard-screen" class="screen">
+            <h2 id="leaderboard-title">📊 CANLI SKOR TABLOSU</h2>
+            
+            <!-- Tablo -->
+            <div class="leaderboard-list" id="leaderboard-rows">
+                <!-- Oyuncu satırları JavaScript ile yerleştirilecek -->
+            </div>
+
+            <!-- Grafik Alanı -->
+            <div class="card chart-card">
+                <h3>📈 Portföy Performans Grafiği (Bakiye Değişimi)</h3>
+                <div class="chart-container">
+                    <canvas id="performance-chart" width="600" height="220"></canvas>
+                </div>
+            </div>
+
+            <button id="next-question-btn" class="btn action-btn">Sıradaki Soruyu Başlat</button>
+        </section>
+
+        <!-- 5. FİNAL TAVSİYESİ (QUOTE) EKRANI -->
+        <section id="quote-screen" class="screen">
+            <div class="card quote-card">
+                <span class="quote-header">💡 BÜYÜK FİNAL ÖNCESİ YATIRIMCI TAVSİYESİ</span>
+                
+                <div class="investor-profile">
+                    <div class="investor-emoji" id="quote-emoji">🧙‍♂️</div>
+                    <h2 class="investor-name" id="quote-author">Warren Buffett</h2>
+                </div>
+                
+                <blockquote id="quote-text">"Borsada herkes açgözlüyken kork, herkes korkarken açgözlü ol."</blockquote>
+                
+                <div class="quote-analysis">
+                    <strong>📚 Analiz:</strong>
+                    <span id="quote-philosophy">Kitlelerin panik veya aşırı coşku anlarında...</span>
+                </div>
+                
+                <div class="quote-tip">
+                    <strong>💡 İpucu:</strong>
+                    <span id="quote-hint">Son soruda, piyasanın panik halinde olduğu...</span>
+                </div>
+                
+                <button id="start-final-btn" class="btn primary-btn">🚀 BÜYÜK FİNAL'E GEÇ</button>
+            </div>
+        </section>
+
+        <!-- 6. OYUN BİTTİ EKRANI -->
+        <section id="gameover-screen" class="screen">
+            <!-- Confetti Canvas -->
+            <canvas id="confetti-canvas"></canvas>
+            
+            <div class="gameover-content">
+                <h2>🏆 OYUN BİTTİ - SKORBORD 🏆</h2>
+                
+                <!-- Başarı Kartı -->
+                <div class="card success-card">
+                    <h3 id="gameover-title">👑 Efsanevi Portföy Yöneticisi</h3>
+                    <div class="roi-summary">
+                        <div>Başlangıç: <span class="dim">10.000,00 TL</span></div>
+                        <div>Son: <span id="final-portfolio-val" class="gain">25.000,00 TL</span></div>
+                        <div>ROI: <span id="roi-val" class="gain">+150.00%</span></div>
+                    </div>
+                </div>
+
+                <!-- Final Skor Tablosu -->
+                <div class="leaderboard-list" id="final-leaderboard-rows">
+                    <!-- Oyuncu satırları JavaScript ile yerleştirilecek -->
+                </div>
+
+                <!-- Grafik Alanı -->
+                <div class="card chart-card">
+                    <h3>📊 Genel Performans Karşılaştırma Grafiği</h3>
+                    <div class="chart-container">
+                        <canvas id="final-performance-chart" width="600" height="220"></canvas>
+                    </div>
+                </div>
+
+                <button id="restart-game-btn" class="btn primary-btn">🔄 Yeniden Başlat</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- HİSSE DETAY POPUP / TOOLTIP (Mobil ve Masaüstü için) -->
+    <div id="stock-tooltip" class="tooltip hidden">
+        <div class="tooltip-header">
+            <span id="stock-full-name">ASELSAN</span>
+            <span id="stock-sector">Savunma Sanayii</span>
+        </div>
+        <div class="tooltip-risk">
+            Risk Seviyesi: <span id="stock-risk-val">Orta</span>
+        </div>
+        <p id="stock-summary">Askeri haberleşme ve savunma sistemleri üretir...</p>
+        <button id="close-tooltip-btn">Kapat</button>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

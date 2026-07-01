@@ -1,0 +1,302 @@
+[
+    {
+        "olay": "Sınır komşumuzda savaş çıktı. Küresel gerilim tırmanıyor!",
+        "secenekler": ["🪖 ASELS", "🛢️ TUPRS", "🛒 BIMAS", "✈️ PGSUS"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Savunma sanayi öne çıkar, havacılık riskten dolayı çakılır."
+    },
+    {
+        "olay": "ŞOK: Merkez Bankası sürpriz bir kararla faizleri %15 indirdi!",
+        "secenekler": ["🏢 ISGYO", "🏦 AKBNK", "🏗️ AKCNS", "💻 LOGO"],
+        "oranlar": [30, 10, 5, -10],
+        "mantik": "Faiz düşünce gayrimenkul ve bankacılık %30 rallisi yapar!"
+    },
+    {
+        "olay": "HUKUKİ KRİZ: X Şirketi CEO'sunun uçağı kayboldu, hakkında gaiplik kararı bekleniyor!",
+        "secenekler": ["📱 TCELL", "💊 SELEC", "🏦 GARAN", "🏢 X_HOLDING"],
+        "oranlar": [5, 10, 0, -30],
+        "mantik": "Gaiplik gibi büyük bir belirsizlik ve yönetim boşluğu, ilgili şirketi %30 aşağı çeker."
+    },
+    {
+        "olay": "SPOR EKONOMİSİ: Fenerbahçe ezeli rakibini yenerek şampiyonluğunu garantiledi!",
+        "secenekler": ["⚽ FENER", "⚽ GSRAY", "⚽ BJKAS", "⚽ TSPOR"],
+        "oranlar": [30, -30, 0, -10],
+        "mantik": "Şampiyonluk garantilendiğinde forma satışı ve yayın gelirleri tavan yapar (+%30)."
+    },
+    {
+        "olay": "Küresel çip krizi! Tayvan'daki fabrikalar üretimi durdurdu.",
+        "secenekler": ["💾 ARDYZ", "🪖 ASELS", "🪟 SISE", "🚗 FROTO"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Yazılım şirketleri (ARDYZ) çip gerektirmez, otomotiv (FROTO) üretimi durdurur."
+    },
+    {
+        "olay": "Hükümet enflasyonu düşürmek için kredi kartına taksiti tamamen kaldırdı!",
+        "secenekler": ["🛒 BIMAS", "🏦 AKBNK", "🛢️ TUPRS", "📺 VESTL"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Taksit bitince peşin parayla beyaz eşya alınmaz, zorunlu gıdaya yönelim başlar."
+    },
+    {
+        "olay": "Pandemi alarmı: Yeni virüs varyantı sebebiyle sokağa çıkma yasağı geldi.",
+        "secenekler": ["📱 TCELL", "🛵 MGROS", "🏭 KCHOL", "✈️ THYAO"],
+        "oranlar": [10, 5, 0, -30],
+        "mantik": "Herkes eve kapanıp internet kullanır. Uçaklar yerde kalacağı için havacılık çöker (-%30)."
+    },
+    {
+        "olay": "Kuraklık tehlikesi! Yaz çok sıcak geçiyor ve tarımsal rekolte düşüyor.",
+        "secenekler": ["🌱 HEKTS", "🥫 TATGD", "🏦 GARAN", "🍺 AEFES"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Verim için tarım ilacı ve tohuma (HEKTS) hücum edilir, su sıkıntısı içeceği vurur."
+    },
+    {
+        "olay": "Elektrikli Araç (EV) Patlaması: Benzinli araçlar şehir merkezinde yasaklandı!",
+        "secenekler": ["⚡ ASTOR", "🚗 FROTO", "🛒 BIMAS", "🛢️ TUPRS"],
+        "oranlar": [30, 10, 0, -10],
+        "mantik": "Şarj altyapısı kuranlar (ASTOR +%30) köşeyi döner, petrol rafineleri değer kaybeder."
+    },
+    {
+        "olay": "Yeşil Enerji: Avrupa Birliği kömür kullananlara 'Karbon Vergisi' getirdi.",
+        "secenekler": ["🌬️ GWIND", "⚡ ENJSA", "✈️ THYAO", "⛏️ ODAS"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Yenilenebilir rüzgar enerjisi kazanırken, kömür santralleri ağır vergi yükü altına girer."
+    },
+    {
+        "olay": "Yapay Zeka Devrimi: Dünyadaki büyük şirketler yapay zeka entegrasyonuna geçiyor.",
+        "secenekler": ["🤖 MIAK", "💻 LOGO", "🛒 BIMAS", "🏭 TOASO"],
+        "oranlar": [30, 10, 0, -10],
+        "mantik": "Geleceğin teknolojisini üretenler %30 uçar, yoğun işgücü gerektiren ağır sanayi baskılanır."
+    },
+    {
+        "olay": "Döviz Kuru Şoku: Dolar bir gecede %15 değer kazandı!",
+        "secenekler": ["🪟 SISE", "⚙️ EREGL", "🛒 MGROS", "☎️ TTKOM"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "İhracat yapan ve döviz geliri olanlar (SISE) kazanır, döviz borcu olanlar (TTKOM) eksi yazar."
+    },
+    {
+        "olay": "Turizm Rekoru: Ülkeye tarihin en büyük turist akını başlıyor!",
+        "secenekler": ["✈️ THYAO", "🍽️ DOCO", "🪖 ASELS", "🛏️ YATAS"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Havayolları ve otel ikram hizmetleri ful çeker, ev eşyası yenileme ertelenir."
+    },
+    {
+        "olay": "Yabancı Yatırımcı: Ülkenin kredi notu arttı, milyarlarca dolar sıcak para giriyor.",
+        "secenekler": ["🏦 AKBNK", "🏭 KCHOL", "🛒 SOKM", "🥇 KOZAL"],
+        "oranlar": [10, 5, 0, -10],
+        "mantik": "Yabancı önce büyük bankalara girer. Güvenli liman olan altından (KOZAL) para çıkar."
+    },
+    {
+        "olay": "Maden Kazası: Ülkenin en büyük madenlerinden birinde faaliyet durduruldu.",
+        "secenekler": ["⚡ ENJSA", "📱 TCELL", "🛒 BIMAS", "⛏️ KOZAL"],
+        "oranlar": [10, 5, 0, -30],
+        "mantik": "Kaza yapan maden şirketi güven ve üretim kaybından dolayı -%30 çakılır."
+    },
+    {
+        "olay": "Lityum Batarya Keşfi: Ülkedeki tuz gölünde devasa lityum yatakları bulundu!",
+        "secenekler": ["🔋 KONTROL", "⚡ ASTOR", "🚗 FROTO", "🛢️ TUPRS"],
+        "oranlar": [35, 15, 10, -5],
+        "mantik": "Batarya teknolojisi üretenler uçar, fosil yakıt talebi beklentisi düşer."
+    },
+    {
+        "olay": "Konut Kredisi Kampanyası: Devlet kamu bankaları üzerinden 0.99 faizli kredi başlattı!",
+        "secenekler": ["🏢 ISGYO", "🏗️ AKCNS", "🏦 HALKB", "📺 VESTL"],
+        "oranlar": [30, 20, 10, 5],
+        "mantik": "Ev alımları patlar, çimento ve gmy sektörü tavan yapar. Bankaların kredi hacmi artar."
+    },
+    {
+        "olay": "Siber Saldırı: Ülkenin en büyük telekomünikasyon altyapısı saatlerce çöktü!",
+        "secenekler": ["🛡️ KARYE", "☎️ TTKOM", "🏦 AKBNK", "🛒 BIMAS"],
+        "oranlar": [15, -20, -5, 0],
+        "mantik": "Telekom altyapısı prestij kaybeder, siber güvenlik şirketlerine hücum başlar."
+    },
+    {
+        "olay": "Altın Madeni Müjdesi: Ege bölgesinde milyarlarca dolar değerinde rezerv keşfedildi!",
+        "secenekler": ["🥇 KOZAL", "⛏️ ODAS", "⚙️ EREGL", "🏦 GARAN"],
+        "oranlar": [30, 10, 5, 2],
+        "mantik": "Milli altın madencisi hisseleri tavan yapar, madencilik yan sanayisi canlanır."
+    },
+    {
+        "olay": "Savunma İhracatı: Yerli İHA'lar Avrupa Birliği üyesi bir ülkeye ihraç edildi!",
+        "secenekler": ["🪖 ASELS", "🏭 KCHOL", "✈️ THYAO", "🖥️ LOGO"],
+        "oranlar": [20, 8, 3, 2],
+        "mantik": "Savunma sanayi devine uluslararası güven ve nakit girdisi sağlanır."
+    },
+    {
+        "olay": "Gümrük Birliği Revizyonu: Avrupa ile sanayi ürünlerinde vergiler tamamen kaldırıldı!",
+        "secenekler": ["🏭 TOASO", "⚙️ EREGL", "🪟 SISE", "🛒 MGROS"],
+        "oranlar": [25, 15, 10, -2],
+        "mantik": "İhracatçı otomotiv ve demir-çelik sanayisi Avrupa pazarına kolay erişim sağlar."
+    },
+    {
+        "olay": "Gıda Fiyat Sabitlemesi: Hükümet temel 50 gıda maddesinde fiyat sabitlemesi getirdi!",
+        "secenekler": ["🛒 BIMAS", "🛒 SOKM", "🥫 TATGD", "🏦 GARAN"],
+        "oranlar": [-15, -15, -5, 0],
+        "mantik": "Kar marjları baskılanacağı için perakende gıda marketleri sert satış yer."
+    },
+    {
+        "olay": "Büyük Deprem Söylentisi: Jeologlar Marmara'da riskin kritik seviyeye çıktığını açıkladı!",
+        "secenekler": ["🏗️ AKCNS", "🏢 ISGYO", "✈️ PGSUS", "🏥 EGEEN"],
+        "oranlar": [15, -20, -10, 0],
+        "mantik": "Marmara'daki gayrimenkuller değer kaybeder, çimento ve yeniden yapılanma hisseleri öne çıkar."
+    },
+    {
+        "olay": "Karadeniz Gazı: Doğal gaz üretim kapasitesinin iki katına çıkarıldığı açıklandı!",
+        "secenekler": ["⚡ ENJSA", "🛢️ TUPRS", "⚙️ EREGL", "🛒 BIMAS"],
+        "oranlar": [15, 5, 2, 0],
+        "mantik": "Yerli enerji dağıtım ve gaz ile ilişkili enerji holdingleri olumlu etkilenir."
+    },
+    {
+        "olay": "Otomobilde ÖTV İndirimi: Cumhurbaşkanlığı otomobillerde ÖTV'yi %50 düşürdü!",
+        "secenekler": ["🚗 FROTO", "🏭 TOASO", "🛢️ TUPRS", "🛋️ YATAS"],
+        "oranlar": [25, 25, 5, 2],
+        "mantik": "Otomotiv satışları patlayacağı için üretici şirketler büyük ralli yapar."
+    },
+    {
+        "olay": "Havacılıkta Grev: Sendika ile havayolları anlaşamadı, pilotlar greve gidiyor!",
+        "secenekler": ["✈️ THYAO", "✈️ PGSUS", "🍽️ DOCO", "📱 TCELL"],
+        "oranlar": [-25, -25, -15, 2],
+        "mantik": "Uçuş iptalleri nedeniyle havacılık ve catering sektörü ağır darbe alır."
+    },
+    {
+        "olay": "Temettü Dağıtım Yasağı: BDDK bankaların kar dağıtmasını bu yıl için yasakladı!",
+        "secenekler": ["🏦 AKBNK", "🏦 GARAN", "🏦 YKBNK", "🏭 KCHOL"],
+        "oranlar": [-15, -15, -15, -5],
+        "mantik": "Temettü yatırımcıları banka hisselerinden kaçar, bankacılık endeksi çöker."
+    },
+    {
+        "olay": "Demir-Çelik İthalat Kotası: Hükümet ucuz Çin çeliğine karşı gümrük vergisi koydu!",
+        "secenekler": ["⚙️ EREGL", "🏗️ AKCNS", "🚗 FROTO", "⚡ ASTOR"],
+        "oranlar": [20, -5, -3, -2],
+        "mantik": "Yerli çelik üreticisi korunur. Çeliği hammadde olarak kullanan sektörlerin maliyeti artar."
+    },
+    {
+        "olay": "5G İhalesi Tamamlandı: Ülkede 5G altyapı kurulum sözleşmeleri imzalandı!",
+        "secenekler": ["📱 TCELL", "☎️ TTKOM", "🖥️ LOGO", "🏭 KCHOL"],
+        "oranlar": [20, 15, 10, 5],
+        "mantik": "Yeni teknoloji ile operatörlerin abone başı gelirleri (ARPU) artış trendine girer."
+    },
+    {
+        "olay": "Pamuk Hasadı Krizi: Çukurova'da aşırı yağışlar pamuk mahsulünü çürüttü!",
+        "secenekler": ["🌱 HEKTS", "🛋️ YATAS", "🛒 SOKM", "🏦 GARAN"],
+        "oranlar": [10, -15, -2, 0],
+        "mantik": "Tekstil hammaddesi pahalanacağı için mobilya ve tekstil üreticileri darbe alır."
+    },
+    {
+        "olay": "Körfez Sermayesi: Arap fonları yerli holding hisselerini topladığını duyurdu!",
+        "secenekler": ["🏭 KCHOL", "⚡ ENJSA", "🏦 AKBNK", "🥇 KOZAL"],
+        "oranlar": [18, 10, 8, -2],
+        "mantik": "Yabancı ortaklık söylentisi holding ve iştiraklerine büyük alıcı çeker."
+    },
+    {
+        "olay": "Uluslararası Ambargo: Türkiye'ye askeri parça tedariği durduruldu!",
+        "secenekler": ["🪖 ASELS", "✈️ THYAO", "⚙️ EREGL", "💻 LOGO"],
+        "oranlar": [-20, -5, -5, 5],
+        "mantik": "Ambargo askeri savunma üretimini yavaşlatır. Yazılım sektörü fiziksel parçaya bağımlı değildir."
+    },
+    {
+        "olay": "Kredi Derecelendirme Sürprizi: Fitch Türkiye'nin görünümünü durağandan pozitife çevirdi!",
+        "secenekler": ["🏦 GARAN", "🏭 KCHOL", "🪟 SISE", "🥇 KOZAL"],
+        "oranlar": [15, 10, 8, -10],
+        "mantik": "Ülke risk primi (CDS) düşer, yabancı fonlar banka ve sanayi hisselerine yönelir."
+    },
+    {
+        "olay": "Kripto Vergi Yasası: Kripto paralardan %20 stopaj vergisi alınacağı netleşti!",
+        "secenekler": ["🏦 AKBNK", "💾 ARDYZ", "🏢 X_HOLDING", "🥇 KOZAL"],
+        "oranlar": [8, 5, 0, -5],
+        "mantik": "Vergi gelince para kriptodan çıkıp geleneksel bankacılık ve BIST mevduatına kayar."
+    },
+    {
+        "olay": "Uzay Misyonu: Türkiye ilk yerli uydusunu yörüngeye başarıyla fırlattı!",
+        "secenekler": ["🪖 ASELS", "📱 TCELL", "🖥️ LOGO", "⚙️ EREGL"],
+        "oranlar": [20, 10, 5, 2],
+        "mantik": "Haberleşme ve uydu elektroniğini üreten yerli savunma devleri prestij kazanır."
+    },
+    {
+        "olay": "Büyük Kuraklık: Barajlardaki doluluk oranı %10'un altına geriledi!",
+        "secenekler": ["🌱 HEKTS", "🍺 AEFES", "🏗️ AKCNS", "🛒 BIMAS"],
+        "oranlar": [10, -20, -5, 0],
+        "mantik": "Tarım ilacı ve sulama sistemleri öne çıkar, su yoğun bira fabrikaları üretime ara verir."
+    },
+    {
+        "olay": "Enflasyon Muhasebesi: Şirketlerin bilançolarında enflasyon düzeltmesi zorunlu oldu!",
+        "secenekler": ["🖥️ LOGO", "🏦 GARAN", "🏭 KCHOL", "🏢 ISGYO"],
+        "oranlar": [15, -10, -5, -5],
+        "mantik": "Bilanço düzeltmeleri yazılım şirketlerine iş çıkarır, bankaların fiktif karları erir."
+    },
+    {
+        "olay": "Asgari Ücret Zammı: Asgari ücrete beklenenin üzerinde %45 zam yapıldı!",
+        "secenekler": ["🛒 BIMAS", "🛒 MGROS", "🏭 TOASO", "🏗️ AKCNS"],
+        "oranlar": [-10, -10, -5, -2],
+        "mantik": "Çalışan sayısı çok yoğun olan perakende ve sanayi şirketlerinin personel maliyeti katlanır."
+    },
+    {
+        "olay": "Teknoloji Teşvik Paketi: Ar-Ge harcamalarına %200 vergi indirimi getirildi!",
+        "secenekler": ["💻 LOGO", "💾 ARDYZ", "🤖 MIAK", "🛢️ TUPRS"],
+        "oranlar": [25, 25, 20, 2],
+        "mantik": "Yazılım ve bilişim firmalarının net karlılık potansiyeli hızla yükselir."
+    },
+    {
+        "olay": "Rusya Doğal Gaz İndirimi: Rusya Türkiye'ye gaz fiyatında %25 indirim yaptı!",
+        "secenekler": ["🪟 SISE", "🏗️ AKCNS", "⚙️ EREGL", "⚡ ENJSA"],
+        "oranlar": [20, 15, 12, 10],
+        "mantik": "Gazı ergitme ve eritme fırınlarında yoğun kullanan cam, demir-çelik ve çimento coşar."
+    },
+    {
+        "olay": "Kur Korumalı Mevduatın Sonu: Merkez Bankası KKM hesaplarını tamamen tasfiye etti!",
+        "secenekler": ["🏦 YKBNK", "🏦 AKBNK", "🥇 KOZAL", "🏢 ISGYO"],
+        "oranlar": [15, 15, -5, 5],
+        "mantik": "Bankaların üzerindeki bilanço yükü kalkar, mevduat faiz rekabeti dengelenir."
+    },
+    {
+        "olay": "AB Yeşil Mutabakatı: Karbon salınımını azaltmayan sanayicilere ek vergi kapıda!",
+        "secenekler": ["🌬️ GWIND", "⚙️ EREGL", "🛢️ TUPRS", "🏗️ AKCNS"],
+        "oranlar": [20, -12, -10, -10],
+        "mantik": "Yenilenebilir rüzgar enerjisi coşar, ağır sanayi tesisleri karbon cezası yer."
+    },
+    {
+        "olay": "Körfez Turizm Anlaşması: Körfez ülkeleriyle vizeler karşılıklı olarak kaldırıldı!",
+        "secenekler": ["✈️ THYAO", "🍽️ DOCO", "🏢 ISGYO", "🛒 SOKM"],
+        "oranlar": [18, 12, 5, 2],
+        "mantik": "Turist akışı hızlanır, havayolu şirketleri ve ikram tedarikçileri kazanç yazar."
+    },
+    {
+        "olay": "Mermer Yatakları Buluşu: Afyon'da dünyanın en büyük beyaz mermer damarı keşfedildi!",
+        "secenekler": ["⛏️ ODAS", "🏗️ AKCNS", "🏢 ISGYO", "🛒 BIMAS"],
+        "oranlar": [22, 5, 2, 0],
+        "mantik": "Maden iştirakleri olan enerji ve maden holdingleri değer kazanır."
+    },
+    {
+        "olay": "Nükleer Santral Lisansı: Akkuyu nükleer santrali ilk elektrik üretim lisansını aldı!",
+        "secenekler": ["⚡ ENJSA", "⚡ ASTOR", "⚙️ EREGL", "🛢️ TUPRS"],
+        "oranlar": [15, 10, 5, 2],
+        "mantik": "Elektrik dağıtım şebekeleri ve trafo üreticileri (ASTOR) yeni sözleşmelerle büyür."
+    },
+    {
+        "olay": "Çin'de Fabrika Kapatmaları: Çin hükümeti çevre kirliliği nedeniyle demir ocaklarını kapattı!",
+        "secenekler": ["⚙️ EREGL", "🪟 SISE", "🚗 FROTO", "⚡ ASTOR"],
+        "oranlar": [25, 5, -5, -2],
+        "mantik": "Küresel çelik arzı daralır, yerli demir-çelik devi EREGL fiyat artışıyla ralli yapar."
+    },
+    {
+        "olay": "İnternet Altyapı Yatırımı: Ulaştırma Bakanlığı fiber kablo döşeme bütçesini 3 katına çıkardı!",
+        "secenekler": ["☎️ TTKOM", "📱 TCELL", "🖥️ LOGO", "🏦 GARAN"],
+        "oranlar": [22, 12, 8, 2],
+        "mantik": "Türk Telekom fiber altyapı tekelini büyüteceği için doğrudan pozitif etkilenir."
+    },
+    {
+        "olay": "Yerli Otomobil Siparişi: Kamu kurumları 30 bin adet yerli elektrikli araç alacağını açıkladı!",
+        "secenekler": ["🔋 KONTROL", "🚗 FROTO", "⚡ ASTOR", "🛢️ TUPRS"],
+        "oranlar": [25, 15, 10, -2],
+        "mantik": "Elektrikli araç parça, batarya üreticileri ve otomotiv sektörü canlanır."
+    },
+    {
+        "olay": "Dizel Araç Vergisi: Dizel yakıt kullanan ticari araçlara çevre vergisi getirildi!",
+        "secenekler": ["⚡ ASTOR", "🛢️ TUPRS", "🚗 FROTO", "🛒 BIMAS"],
+        "oranlar": [20, -15, -8, -2],
+        "mantik": "Elektrikli altyapı kazandırır, petrol rafineleri dizel talebi düşeceğinden zarar görür."
+    },
+    {
+        "olay": "Güneş Paneli Desteği: Çatısına güneş paneli kuran evlere 10 yıl vergi muafiyeti geldi!",
+        "secenekler": ["🔋 KONTROL", "⚡ ENJSA", "🏢 ISGYO", "🍺 AEFES"],
+        "oranlar": [28, 18, 5, 0],
+        "mantik": "Güneş enerjisi sistem kurucuları ve akıllı şebeke firmaları hızla yükselir."
+    }
+]
